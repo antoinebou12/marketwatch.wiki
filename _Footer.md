@@ -1,1 +1,1 @@
-AAntoine Boucher
+Antoine Boucher <antoine.boucher012@gmail.com>
