@@ -1,0 +1,84 @@
+OPTIONS /v1/games HTTP/2
+Host: vse-api.marketwatch.com
+Accept: */*
+Access-Control-Request-Method: POST
+Access-Control-Request-Headers: content-type
+Origin: https://www.marketwatch.com
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.5563.111 Safari/537.36
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: same-site
+Sec-Fetch-Dest: empty
+Referer: https://www.marketwatch.com/games
+Accept-Encoding: gzip, deflate
+Accept-Language: en-US,en;q=0.9
+
+POST /v1/games HTTP/2
+Host: vse-api.marketwatch.com
+Cookie: mw_loc=%7B%22Region%22%3A%22QC%22%2C%22Country%22%3A%22CA%22%2C%22Continent%22%3A%22NA%22%2C%22ApplicablePrivacy%22%3A0%7D; gdprApplies=false; ab_uuid=f4aef586-4366-4a28-8e87-b0d3bf44b7c9; fullcss-home=site-491a1587ee.min.css; icons-loaded=true; dnsDisplayed=undefined; ccpaApplies=false; signedLspa=undefined; _sp_su=false; AMCVS_CB68E4BA55144CAA0A4C98A5%40AdobeOrg=1; ccpaUUID=dfce03a7-7b94-4237-8533-e5a25a96e578; __gads=ID=8e06bd1e8f16560e:T=1680530668:S=ALNI_MYTRGBHNFoeYq69jr8V1rDhp78Vzg; __gpi=UID=000009746729efdd:T=1680530668:RT=1680530668:S=ALNI_MZmwBBpFx3s3N51YUD8F_b4RJIURA; AMCV_CB68E4BA55144CAA0A4C98A5%40AdobeOrg=1585540135%7CMCIDTS%7C19451%7CMCMID%7C72234906072929582991820707869920908614%7CMCAID%7CNONE%7CMCOPTOUT-1680537868s%7CNONE%7CMCAAMLH-1681135468%7C7%7CMCAAMB-1681135468%7Cj8Odv6LonN4r3an7LhD3WZrU1bUpAkFkkiY1ncBR96t2PTI%7CMCSYNCSOP%7C411-19458%7CvVersion%7C4.4.0; s_sq=djglobal%252Cdjwsj%3D%2526pid%253Dhttps%25253A%25252F%25252Fwww.marketwatch.com%25252F%2526oid%253Dhttps%25253A%25252F%25252Faccounts.marketwatch.com%25252Flogin%25253Ftarget%25253Dhttps%2525253A%2525252F%2525252Fwww.marketwatch.com%2525252F%2526ot%253DA; djcs_route=ab02cc75-9700-404b-9a8b-230d3ec45c22; run-sso=true; djcs_secid=MzU0MDZkNWEtYjA4YS00NzQwLTllNzAtMzYxNGU4MTYxMjMz.PWGQpu6lZM8unUQ5ToHY3W5uR2qK897EPuuBRVAVdco; TR=V2-788111e22adbb8f7e2d042f0fe06e13320c7dbb8b728a01c8385c4507a7f487c; djcs_auto=M1680469424%2FJFKYsVkNX0kExnk2uen%2FbK2c84O0okNHRq2m%2FFNdgHCjDV8eGX0eg50HC2igQdtXSFiv%2FjOeqLRdCpRC3op9Crv561UAsJHu5%2FJlxYVLah8kZKmHbLrv7qLDI9b1vt8eeXnxUhx%2BFLKJ4%2FLUnONtUQRbCcq24yogEA3ni36y3clR7K189gnP3OQmT7YGwLwgsal0eaKMgxLNHBauoXGMqWUHXPosoQhkRQov7jD68XIi9bseWFM6lCsC6nppqUqvbMmNcC1Xwe3dEuLjabRoy8CiKjLkcLYyW860IF8it1wwJWrtLLxXIp7pBSC0hdUqT1Levj5FbjWteAwvCN5zAxaIDek6QoqK5TRoAVJ2z4dMdOEBDDBdeQk0Htn5fKjJ%2BeaBUSJ9PnfyjIYo%2BCAQnEINxjGK355ykQ79YYdNo48VM%2Fl7Zcq3VZqLQbY3LjlMG; djcs_session=M1680533028%2F7OpUro8INK8wNrbZKJ5yEG3C3vMn3AyP%2BkTrVMTsIRUvI3IfD%2BLMobifa4qYce565eIOiuSLObAxtAgnzIbR%2BAV1KnLIZg2Wc2W8poWceHcHFJG%2BfvZMG7nLBSfJE5DMNvzOmrTuVkuLL%2B51ih%2FSUXtXR7MypFA2a0xkMbC0oK4rQ9xJBzvSZ51cdu%2B%2BSihiVs%2FKbZFhSDm853sYElY7jzliM3DwswT2ruD%2FDtLDokAuuFMGnuKcc0zH8P%2BylLeSK4M3XJipQ2ifnwbVDKTjOrTgFYBNkvbfcIg0aH1t3U81mvI36n6BeoUagutm1hIiD%2FCuzRdKisfRSlYZdQk26igULkys8%2FPyMqsdCLloEeE2hW9fOaaWaQdDnEKg2dRd6868vMhwT3c0NQvlC39u%2FJHcrto%2B3SQ0634JZfAM9ft8%2BTaGMKlBmDpPij34rNNa1lzYdRwTFrY3GWO2luUCr2VpktVFSv4oHBzSMVYCojE%3DG; s_cc=true; cto_bundle=cf4ow19yZXhsMmVPQTl4T1pZV3NCYXJDc2JJM2lFblZNOURpJTJCRDFBdGpiR0UlMkYyT0NrJTJCdlVuZ1dTTFJXdExPOHU4MlhxUk9ENEVib2h2bXJleWdWdmZYbkRvbEglMkZGZUpncDE1NDFrWVIlMkZHblRjMHJNRGJuMiUyRnI0YzREWnlEZzU3SWlucUFZY2hycjJTMFRoTjhPRXlqNlNSYUZNcjlEQjZuUGtSSFVkUiUyRjE5WDJqTSUzRA; permutive-id=47c53d81-0537-453a-ba37-bbd0bc94dd85; _ncg_sp_ses.f57d=*; _ncg_id_=bdb63d22-f7bc-434c-8c49-9fb0c9d3708e; _rdt_uuid=1680535076311.fbe5449d-8608-4606-9fdb-cac8807c692e; _ncg_domain_id_=bdb63d22-f7bc-434c-8c49-9fb0c9d3708e.1.1680535075.1743607075; _pcid=%7B%22browserId%22%3A%22lg0z6zntr3d8qb2d%22%7D; cX_P=lg0z6zntr3d8qb2d; usr_bkt=HY0f8Of9M1; _pctx=%7Bu%7DN4IgrgzgpgThIC5QHYAcqCMWoCYcEMATAI2NQDNldCAGAFh3JvKhoDYoMBmLnGgY2QkyxZDlT4aGfqi6oArPzryayfMnJ1UyfolAAHGFHIBLAB6IQAdwgArEABoQAFwCe%2BqJYDCADRABffydIWABlZ3xnSEt8ADsAe1jHEAgTZygASUJLAE48HF55LgxkHOQaVBx5bS4AoA; _gcl_au=1.1.982314222.1680535077; _fbp=fb.1.1680535077762.603165052; _parsely_session={%22sid%22:1%2C%22surl%22:%22https://www.marketwatch.com/games%22%2C%22sref%22:%22https://www.marketwatch.com/%22%2C%22sts%22:1680535078793%2C%22slts%22:0}; _parsely_visitor={%22id%22:%22pid=8359faa0-9f38-4cbf-83b3-cda1e95263f4%22%2C%22session_count%22:1%2C%22last_session_ts%22:1680535078793}; _ncg_g_id_=a373e530-8c1f-40a0-9a02-f45c97edfe15.3.1680535077.1743607075; cX_G=cx%3A3faiepzqif9i01vfblapfsak7l%3A3u8inyxjp4vw8; s_tp=2134; s_ppv=MW_Games_VSE%2C34%2C34%2C736; utag_main=v_id:018747b223c5004f5dca40f97f7002074001c06c00978$_sn:1$_ss:0$_st:1680536952867$ses_id:1680535069639%3Bexp-session$_pn:2%3Bexp-session$_prevpage:MW_Games_VSE%3Bexp-1680538752870$vapi_domain:marketwatch.com; _ncg_sp_id.f57d=bdb63d22-f7bc-434c-8c49-9fb0c9d3708e.1680535076.1.1680535153.1680535076.4b2bba0a-c6e7-4a35-9ba1-ae5a97727397
+Content-Length: 496
+Sec-Ch-Ua: "Chromium";v="111", "Not(A:Brand";v="8"
+Sec-Ch-Ua-Platform: "Windows"
+Sec-Ch-Ua-Mobile: ?0
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.5563.111 Safari/537.36
+Content-Type: application/json
+Accept: */*
+Origin: https://www.marketwatch.com
+Sec-Fetch-Site: same-site
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: https://www.marketwatch.com/games
+Accept-Encoding: gzip, deflate
+Accept-Language: en-US,en;q=0.9
+
+{"name":"marketwatchapitest69","uri":"marketwatchapitest69","startDateUtc":1680494400000,"endDateUtc":1680580800000,"allowJoinAfterStart":true,"privacyPortfolios":"public","privacyGame":"public","allowComment":true,"description":"","startingAmount":100000,"commissionPerTrade":10,"creditInterestRate":0,"debitInterestRate":0,"minimumTradePrice":2,"maximumTradePrice":500000,"allowShortSelling":true,"marginEnabled":true,"allowLimitOrders":false,"allowStopOrders":false,"allowPartialShares":false}
+
+
+GET /games/marketwatchapitest69 HTTP/2
+Host: www.marketwatch.com
+Cookie: mw_loc=%7B%22Region%22%3A%22QC%22%2C%22Country%22%3A%22CA%22%2C%22Continent%22%3A%22NA%22%2C%22ApplicablePrivacy%22%3A0%7D; gdprApplies=false; ab_uuid=f4aef586-4366-4a28-8e87-b0d3bf44b7c9; fullcss-home=site-491a1587ee.min.css; icons-loaded=true; letsGetMikey=enabled; djvideovol=1; dnsDisplayed=undefined; ccpaApplies=false; signedLspa=undefined; _sp_su=false; AMCVS_CB68E4BA55144CAA0A4C98A5%40AdobeOrg=1; ccpaUUID=dfce03a7-7b94-4237-8533-e5a25a96e578; __gads=ID=8e06bd1e8f16560e:T=1680530668:S=ALNI_MYTRGBHNFoeYq69jr8V1rDhp78Vzg; __gpi=UID=000009746729efdd:T=1680530668:RT=1680530668:S=ALNI_MZmwBBpFx3s3N51YUD8F_b4RJIURA; AMCV_CB68E4BA55144CAA0A4C98A5%40AdobeOrg=1585540135%7CMCIDTS%7C19451%7CMCMID%7C72234906072929582991820707869920908614%7CMCAID%7CNONE%7CMCOPTOUT-1680537868s%7CNONE%7CMCAAMLH-1681135468%7C7%7CMCAAMB-1681135468%7Cj8Odv6LonN4r3an7LhD3WZrU1bUpAkFkkiY1ncBR96t2PTI%7CMCSYNCSOP%7C411-19458%7CvVersion%7C4.4.0; s_sq=djglobal%252Cdjwsj%3D%2526pid%253Dhttps%25253A%25252F%25252Fwww.marketwatch.com%25252F%2526oid%253Dhttps%25253A%25252F%25252Faccounts.marketwatch.com%25252Flogin%25253Ftarget%25253Dhttps%2525253A%2525252F%2525252Fwww.marketwatch.com%2525252F%2526ot%253DA; djcs_route=ab02cc75-9700-404b-9a8b-230d3ec45c22; run-sso=true; djcs_secid=MzU0MDZkNWEtYjA4YS00NzQwLTllNzAtMzYxNGU4MTYxMjMz.PWGQpu6lZM8unUQ5ToHY3W5uR2qK897EPuuBRVAVdco; TR=V2-788111e22adbb8f7e2d042f0fe06e13320c7dbb8b728a01c8385c4507a7f487c; djcs_auto=M1680469424%2FJFKYsVkNX0kExnk2uen%2FbK2c84O0okNHRq2m%2FFNdgHCjDV8eGX0eg50HC2igQdtXSFiv%2FjOeqLRdCpRC3op9Crv561UAsJHu5%2FJlxYVLah8kZKmHbLrv7qLDI9b1vt8eeXnxUhx%2BFLKJ4%2FLUnONtUQRbCcq24yogEA3ni36y3clR7K189gnP3OQmT7YGwLwgsal0eaKMgxLNHBauoXGMqWUHXPosoQhkRQov7jD68XIi9bseWFM6lCsC6nppqUqvbMmNcC1Xwe3dEuLjabRoy8CiKjLkcLYyW860IF8it1wwJWrtLLxXIp7pBSC0hdUqT1Levj5FbjWteAwvCN5zAxaIDek6QoqK5TRoAVJ2z4dMdOEBDDBdeQk0Htn5fKjJ%2BeaBUSJ9PnfyjIYo%2BCAQnEINxjGK355ykQ79YYdNo48VM%2Fl7Zcq3VZqLQbY3LjlMG; djcs_session=M1680533028%2F7OpUro8INK8wNrbZKJ5yEG3C3vMn3AyP%2BkTrVMTsIRUvI3IfD%2BLMobifa4qYce565eIOiuSLObAxtAgnzIbR%2BAV1KnLIZg2Wc2W8poWceHcHFJG%2BfvZMG7nLBSfJE5DMNvzOmrTuVkuLL%2B51ih%2FSUXtXR7MypFA2a0xkMbC0oK4rQ9xJBzvSZ51cdu%2B%2BSihiVs%2FKbZFhSDm853sYElY7jzliM3DwswT2ruD%2FDtLDokAuuFMGnuKcc0zH8P%2BylLeSK4M3XJipQ2ifnwbVDKTjOrTgFYBNkvbfcIg0aH1t3U81mvI36n6BeoUagutm1hIiD%2FCuzRdKisfRSlYZdQk26igULkys8%2FPyMqsdCLloEeE2hW9fOaaWaQdDnEKg2dRd6868vMhwT3c0NQvlC39u%2FJHcrto%2B3SQ0634JZfAM9ft8%2BTaGMKlBmDpPij34rNNa1lzYdRwTFrY3GWO2luUCr2VpktVFSv4oHBzSMVYCojE%3DG; s_cc=true; cto_bundle=cf4ow19yZXhsMmVPQTl4T1pZV3NCYXJDc2JJM2lFblZNOURpJTJCRDFBdGpiR0UlMkYyT0NrJTJCdlVuZ1dTTFJXdExPOHU4MlhxUk9ENEVib2h2bXJleWdWdmZYbkRvbEglMkZGZUpncDE1NDFrWVIlMkZHblRjMHJNRGJuMiUyRnI0YzREWnlEZzU3SWlucUFZY2hycjJTMFRoTjhPRXlqNlNSYUZNcjlEQjZuUGtSSFVkUiUyRjE5WDJqTSUzRA; permutive-id=47c53d81-0537-453a-ba37-bbd0bc94dd85; _ncg_sp_ses.f57d=*; _ncg_id_=bdb63d22-f7bc-434c-8c49-9fb0c9d3708e; _rdt_uuid=1680535076311.fbe5449d-8608-4606-9fdb-cac8807c692e; _ncg_domain_id_=bdb63d22-f7bc-434c-8c49-9fb0c9d3708e.1.1680535075.1743607075; _pcid=%7B%22browserId%22%3A%22lg0z6zntr3d8qb2d%22%7D; cX_P=lg0z6zntr3d8qb2d; usr_bkt=HY0f8Of9M1; _pctx=%7Bu%7DN4IgrgzgpgThIC5QHYAcqCMWoCYcEMATAI2NQDNldCAGAFh3JvKhoDYoMBmLnGgY2QkyxZDlT4aGfqi6oArPzryayfMnJ1UyfolAAHGFHIBLAB6IQAdwgArEABoQAFwCe%2BqJYDCADRABffydIWABlZ3xnSEt8ADsAe1jHEAgTZygASUJLAE48HF55LgxkHOQaVBx5bS4AoA; ln_or=eyIzOTQyNDE3IjoiZCJ9; _gcl_au=1.1.982314222.1680535077; _fbp=fb.1.1680535077762.603165052; _parsely_session={%22sid%22:1%2C%22surl%22:%22https://www.marketwatch.com/games%22%2C%22sref%22:%22https://www.marketwatch.com/%22%2C%22sts%22:1680535078793%2C%22slts%22:0}; _parsely_visitor={%22id%22:%22pid=8359faa0-9f38-4cbf-83b3-cda1e95263f4%22%2C%22session_count%22:1%2C%22last_session_ts%22:1680535078793}; _ncg_g_id_=a373e530-8c1f-40a0-9a02-f45c97edfe15.3.1680535077.1743607075; cX_G=cx%3A3faiepzqif9i01vfblapfsak7l%3A3u8inyxjp4vw8; s_tp=2134; s_ppv=MW_Games_VSE%2C34%2C34%2C736; utag_main=v_id:018747b223c5004f5dca40f97f7002074001c06c00978$_sn:1$_ss:0$_st:1680536952867$ses_id:1680535069639%3Bexp-session$_pn:2%3Bexp-session$_prevpage:MW_Games_VSE%3Bexp-1680538752870$vapi_domain:marketwatch.com; _ncg_sp_id.f57d=bdb63d22-f7bc-434c-8c49-9fb0c9d3708e.1680535076.1.1680535153.1680535076.4b2bba0a-c6e7-4a35-9ba1-ae5a97727397
+Sec-Ch-Ua: "Chromium";v="111", "Not(A:Brand";v="8"
+Sec-Ch-Ua-Mobile: ?0
+Sec-Ch-Ua-Platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.5563.111 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: navigate
+Sec-Fetch-Dest: document
+Referer: https://www.marketwatch.com/games
+Accept-Encoding: gzip, deflate
+Accept-Language: en-US,en;q=0.9
+
+curl 'https://vse-api.marketwatch.com/v1/games/marketwatchapiunittest' \
+  -X 'PATCH' \
+  -H 'authority: vse-api.marketwatch.com' \
+  -H 'accept: */*' \
+  -H 'accept-language: en-US,en;q=0.9' \
+  -H 'content-type: application/json' \
+  -H 'cookie: mw_loc=%7B%22Region%22%3A%22QC%22%2C%22Country%22%3A%22CA%22%2C%22Continent%22%3A%22NA%22%2C%22ApplicablePrivacy%22%3A0%7D; gdprApplies=false; fullcss-home=site-491a1587ee.min.css; icons-loaded=true; AMCVS_CB68E4BA55144CAA0A4C98A5%40AdobeOrg=1; AMCV_CB68E4BA55144CAA0A4C98A5%40AdobeOrg=1585540135%7CMCIDTS%7C19451%7CMCMID%7C47024215443152147972499251011095020766%7CMCAAMLH-1681136420%7C7%7CMCAAMB-1681136420%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1680538821s%7CNONE%7CMCAID%7CNONE%7CvVersion%7C4.4.0; dnsDisplayed=undefined; ccpaApplies=false; signedLspa=undefined; _sp_su=false; ccpaUUID=f8250825-4e8f-4bad-b283-7b6acaab72e2; __gads=ID=21e2442fd273385d:T=1680531621:S=ALNI_MZQREaaipHMZ_9qpvTe6jt0ZSqN2g; __gpi=UID=00000a3e0a5f22e4:T=1680531621:RT=1680531621:S=ALNI_MaC5qNVlu6TSd0cPGhlxoJc4j7z7A; djcs_route=a572d05d-85de-4c2f-9f5d-084c1ab8d962; djcs_secid=MzU0MDZkNWEtYjA4YS00NzQwLTllNzAtMzYxNGU4MTYxMjMz.PWGQpu6lZM8unUQ5ToHY3W5uR2qK897EPuuBRVAVdco; TR=V2-788111e22adbb8f7e2d042f0fe06e13320c7dbb8b728a01c8385c4507a7f487c; djcs_auto=M1680469424%2Ff8DXpkMeGaYYbdhjPjT8GFDiamoXNw4TTJSOi4HH2AqcmOHkJCN9oR36xIJxlmsqpAXQPHW29MeMpyLgq94wppR%2FnDC4Z1VlN9cpxYWJ%2B4uSkqL%2FUiW7VmkhYcvnePkMVj3pOPj6UDJBMpdqaZgVrOzPl1VzvYqeVMukIPgNR5mM7%2Fi7QvnQRX3pqyrfvxPABmmM5PtMa18N3KnutiGK%2BWOPKvVtlLbijm3WLmc27UVwqTn1RNCeAZNk2ATx0oVNdtONlIKOCv9T4L%2B3l1o5GIUQu8%2BnMOasOCGgEdeF9pXiCsu7Toe8l6vm2kdjcmzSae%2Fu%2Fz1eHCwdgulPpNGe4OHyCm%2FIj3x3i1GtXHNhc2pfocKKwZxKl4y64ijCRC%2FC%2BU%2B4A0Zy8ja1mHB0KWglZgCVSZ7jP6n7Ps8TrekXfgI%3DG; djcs_session=M1680525828%2Fpsy%2BHJULdK8zwMKEwHKll2t%2BPFz34lQDVDtOp4siuA9EDO12D2bL5SFksQtkS5cnGiYZozKoiNwZETVlWXR6O7ZvgpWqXbcER7XDQzesBRRScNpaJtdx%2F3MAZ9K0MAmX76AL%2FxS5Sclt6IwwV4E8KZPbciL6LDIza2urK5dbRoQ9NZd9GNENSCnq%2FlKlI3UUAp5Yfb8u0HfY8FqlmYuL1G2QCslhHzpIrEyBjyYHJQ9cG%2F6RDJ8%2BocC7BXbzGuJEWsCY3mPiQafuB5O10dyc1r1MEh10TjrMf0Z788iHiAjqo5PgXBifosIe2CtnV1TI9B%2Flm8N7%2F9qm3vh95W1VbPTp5JMxVu5Gpi5p%2FPT8W8G8HfxLJtF%2FH0ggXnebQXIeF%2F%2FpwkYLa4Ev8RiIpSo8MhZ4r3M1NrHvQyfbO72aBmepzZxHQQeEUDupowEMLPjtAx2cdFJA7tcfWHYxNu%2FvUq1IHH4Zi%2FWKqFvmIE2vK%2Bk%3DG; s_cc=true; _rdt_uuid=1680531639263.5dc071a5-8bc8-457a-9569-3aa709f4b68a; _ncg_id_=bba5bc1a-d03f-4480-a2e6-01df364ac0ca; _ncg_domain_id_=bba5bc1a-d03f-4480-a2e6-01df364ac0ca.1.1680531639.1743603639; _pcid=%7B%22browserId%22%3A%22lg0x5c3w18fa4gqm%22%7D; cX_P=lg0x5c3w18fa4gqm; _gcl_au=1.1.1348219136.1680531641; _parsely_session={%22sid%22:1%2C%22surl%22:%22https://www.marketwatch.com/%22%2C%22sref%22:%22https://accounts.google.com/%22%2C%22sts%22:1680531641329%2C%22slts%22:0}; _parsely_visitor={%22id%22:%22pid=a39412dc-0375-4ee7-af8b-2de764a0a68d%22%2C%22session_count%22:1%2C%22last_session_ts%22:1680531641329}; _ncg_g_id_=380647ad-5f31-4358-9bb8-13d3785b86a9.3.1680531640.1743603639; _fbp=fb.1.1680531641868.46849909; cX_G=cx%3A9utryljks80u1lodngyzkiafr%3A3vb3g1x1jghmm; permutive-id=47c53d81-0537-453a-ba37-bbd0bc94dd85; wsjregion=na%2Cus; ab_uuid=01651348-2410-4e66-92e0-8a60a41f8060; _pxvid=5595e724-d22c-11ed-ab5f-76684d51566f; ncbsc=true; cpbsc=true; _cls_v=b7a9bfc7-f299-4797-b371-60455d059329; _cls_s=b943dad7-4a89-47e9-8c84-d5130a8c94b1:0; oasp=false; s_vnum=1712068340626%26vn%3D1; s_vmonthnum=1682913600629%26vn%3D1; phnorjc=1; s_sq=djwsj%3D%2526pid%253Dhttps%25253A%25252F%25252Fwww.marketwatch.com%25252F%2526oid%253Dhttps%25253A%25252F%25252Fwww.marketwatch.com%25252Fgames%25252F%2526ot%253DA; csrf_token_personal=5oTwY47P-F32JJWG_Rm5zg471HLLwiReHBxs; cto_bundle=2-1aF192RXg1aGJlYlRmSUZpR1dYd3FES2hnQlczb1J2ekhQMG1XNThYSSUyRk5YSVBIQVZSeXY4OFVkQ1J6UzEzSUxQcVpPNUJ5U3RFSmVzeFR2elpmTkNKS3gyNDl4JTJGWlowJTJGd0Y3YlZ1UU1Vbmd3bVRZZlIzeG1jQkp0RkdSeXBoZWV3MzBwOUtKWVJNY3hPZk04bWxBNlFlJTJCZyUzRCUzRA; mw_bulletins=Eu79us%7COi62rd; usr_prof_v2=eyJpYyI6Nn0%3D; utag_main=v_id:0187477d8b640015609963dd8bbe0506f001c06700978$_sn:1$_ss:0$_st:1680537616638$ses_id:1680531622759%3Bexp-session$_pn:29%3Bexp-session$_prevpage:MW_Games_VSE_Settings%3Bexp-1680539416654$vapi_domain:marketwatch.com; _ncg_sp_id.f57d=bba5bc1a-d03f-4480-a2e6-01df364ac0ca.1680531639.1.1680535818.1680531639.487a8176-0cf1-4bf1-9dd7-c2d353c10cc7; usr_bkt=63L1D4y2F9; _pctx=%7Bu%7DN4IgrgzgpgThIC5QHYAcqCMWoCYcEMATAI2NQDNldCAGAFh3JvKhoDYoMBmLnGgY2QkyxZDlT4aGfqi6oArPzryayfMnJ1UyfolAAHGFHIBLAB6IQAdwgArEABoQAFwCe%2BqJYDCADRABffydIWABlZ3xnSEt8ADsAe1jHEAgTZygASUJLAE48HF55LgxkHOQaVBx5bS4AoA; s_tp=4579; s_ppv=MW_Games_VSE_Settings%2C29%2C29%2C1321' \
+  -H 'origin: https://www.marketwatch.com' \
+  -H 'referer: https://www.marketwatch.com/games/marketwatchapiunittest/settings' \
+  -H 'sec-ch-ua: "Google Chrome";v="111", "Not(A:Brand";v="8", "Chromium";v="111"' \
+  -H 'sec-ch-ua-mobile: ?0' \
+  -H 'sec-ch-ua-platform: "Windows"' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-site' \
+  -H 'user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36' \
+  --data-raw '{"privacyPortfolios":"private","privacyGame":"private","password":"test1234","allowJoinAfterStart":"true","allowComment":"false","allowCrypto":"false","description":"marketwatchapiunittest\n\nfor https://github.com/antoinebou12/marketwatch"}' \
+  --compressed
+
+curl 'https://vse-api.marketwatch.com/v1/games/marketwatchapiunittest' \
+  -X 'OPTIONS' \
+  -H 'authority: vse-api.marketwatch.com' \
+  -H 'accept: */*' \
+  -H 'accept-language: en-US,en;q=0.9' \
+  -H 'access-control-request-headers: content-type' \
+  -H 'access-control-request-method: PATCH' \
+  -H 'origin: https://www.marketwatch.com' \
+  -H 'referer: https://www.marketwatch.com/games/marketwatchapiunittest/settings' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-site' \
+  -H 'user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36' \
+  --compressed
